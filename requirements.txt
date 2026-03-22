@@ -1,0 +1,21 @@
+# --- LiveKit Voice AI Framework ---
+livekit-agents
+livekit-plugins-openai
+livekit-plugins-silero
+
+# --- RAG & Vector Database ---
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-text-splitters
+chromadb
+
+# --- Data Ingestion & Scraping ---
+pypdf
+playwright
+beautifulsoup4
+
+# --- Utilities ---
+python-dotenv
+nest_asyncio

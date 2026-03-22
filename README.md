@@ -17,7 +17,7 @@ User (Voice) <---> LiveKit Server <---> Python Agent (Worker)
                 [STT: Whisper-1] <----------|----------> [TTS: OpenAI Nova]
                                             |
                 [RAG: ChromaDB] <-----------|-----------> [LLM: GPT-4o]
-՝՝՝                
+```                
 
 🔄 How It Works
 User speaks in Armenian

@@ -18,6 +18,7 @@ User (Voice) <---> LiveKit Server <---> Python Agent (Worker)
                                             |
                 [RAG: ChromaDB] <-----------|-----------> [LLM: GPT-4o]
 
+---
 
 🔄 How It Works
 User speaks in Armenian
@@ -71,6 +72,18 @@ project-root/
 ├── .gitignore
 └── README.md
 
+> Note: `chroma_db/` and `data/` folders are ignored by git. Run `build_db.py` to generate the database locally.
+
+⚠️ Important / Testing Note
+Due to API usage costs, the full voice pipeline (STT + TTS + LLM) was not extensively tested end-to-end.
+All components are fully implemented and integrated.
+The system is designed to work with valid API keys.
+Estimated cost for testing is under $5.
+To test:
+1. Add your OpenAI API key
+2. Run the LiveKit server
+3. Start the agent
+
 🛠 Setup Instructions
     Prerequisites
     Python 3.9+
@@ -78,7 +91,7 @@ project-root/
     OpenAI API key
 
 1. Installation
-git clone <your-repo-link>
+git clone https://github.com/LevonBaghdasaryan/Voice_AI_Support_Agent.git
 cd <repo-folder>
 pip install -r requirements.txt
 
@@ -97,23 +110,7 @@ livekit-server --dev
 Run the agent:
 python agent.py dev
 
-⚠️ Testing Note
-
-Due to API usage costs, the full voice pipeline (STT + TTS + LLM) was not extensively tested end-to-end.
-
-However, the system is fully implemented and designed to work correctly with valid API keys.
-
-To test:
-
-Add your API key
-Run LiveKit server
-Start the agent
-
-Estimated testing cost is under $5.
-
-
 🧪 Example Queries
-
 Credits
 "Ի՞նչ վարկեր ունի x բանկը"
 

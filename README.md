@@ -17,8 +17,7 @@ User (Voice) <---> LiveKit Server <---> Python Agent (Worker)
                 [STT: Whisper-1] <----------|----------> [TTS: OpenAI Nova]
                                             |
                 [RAG: ChromaDB] <-----------|-----------> [LLM: GPT-4o]
-
----
+՝՝՝                
 
 🔄 How It Works
 User speaks in Armenian
@@ -31,7 +30,6 @@ Audio is streamed back via LiveKit
 
 
 🛠 Tech Stack & Model Grounding
-
 Framework: LiveKit (Open Source)
 Chosen for real-time communication and low-latency WebRTC handling without vendor lock-in.
 
@@ -48,7 +46,6 @@ Vector DB: ChromaDB
 Used for Retrieval-Augmented Generation (RAG) to ensure factual accuracy and prevent hallucinations.
 
 🧱 Design Choices & Scalability
-
 Hybrid Data Ingestion
 Playwright-based scraper simulates user interactions (clicking lists, expanding sections) to extract full data from dynamic banking websites.
 
